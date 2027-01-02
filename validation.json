@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2027-01-02T16:23:28.345Z",
+  "source": "DIRECTV Perú",
+  "timezoneSource": "America/Lima (UTC-05:00)",
+  "outputTimezone": "UTC (+0000)",
+  "status": "actualizado",
+  "extractionError": null,
+  "totalChannels": 363,
+  "totalProgrammes": 25664,
+  "overlappingProgrammes": 0,
+  "channelIdPrefix": "directv.pe.",
+  "foreignCountryIds": 0
+}
